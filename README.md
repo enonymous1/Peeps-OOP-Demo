@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](CMakeLists.txt)
 
+![Display Records after cloning: Teacher Ada, Student Grace, and Ada's clone still a Teacher with salary intact](screenshots/session.png)
+
 ## Description
 
 Peeps-OOP-Demo is a tiny console app that teaches the one OOP idea
@@ -343,6 +345,8 @@ a factory test proving the new type is creatable through
 - `docs/assets/` — `demo.gif` (real terminal session, see Sample
   session)
 - `docs/workflows.md` — what automation runs, when, and why
+- `screenshots/` — real terminal captures (see
+  `screenshots/README.md`)
 - `CMakeLists.txt`, `CMakePresets.json`, `CHANGELOG.md`
 - `.github/workflows/ci.yml`, `.clang-format`, `LICENSE`
 

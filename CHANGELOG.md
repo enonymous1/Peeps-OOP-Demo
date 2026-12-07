@@ -18,6 +18,10 @@ follows Keep a Changelog, and versioning follows Semantic Versioning.
 
 ### Added
 
+- `screenshots/session.png`: a real terminal capture of Display
+  Records after cloning (README hero), with capture notes in
+  `screenshots/README.md`. The demo GIF stays at
+  `docs/assets/demo.gif`.
 - `docs/workflows.md` explaining the CI, Release, and Dependabot
   automation — triggers, permissions, and reasoning — with an
   actions-used table (vendor, link, typical usage). To be updated
