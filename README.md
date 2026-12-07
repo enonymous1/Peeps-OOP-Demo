@@ -342,6 +342,7 @@ a factory test proving the new type is creatable through
   CTest)
 - `docs/assets/` — `demo.gif` (real terminal session, see Sample
   session)
+- `docs/workflows.md` — what automation runs, when, and why
 - `CMakeLists.txt`, `CMakePresets.json`, `CHANGELOG.md`
 - `.github/workflows/ci.yml`, `.clang-format`, `LICENSE`
 

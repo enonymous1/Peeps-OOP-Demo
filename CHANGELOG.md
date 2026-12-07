@@ -3,6 +3,26 @@
 All notable changes to this project are documented here. The format
 follows Keep a Changelog, and versioning follows Semantic Versioning.
 
+## [Unreleased]
+
+### Changed
+
+- GitHub Actions bumped to their Node 24 majors (checkout v7,
+  upload-artifact v7, download-artifact v8,
+  softprops/action-gh-release v3). Dependabot added: one grouped
+  monthly PR for Actions — the only ecosystem that applies, since
+  the program has zero dependencies. CI gained concurrency
+  cancellation; the release step now fails if no files match
+  instead of publishing an empty release. Version bumped to 2.1.2
+  for the next tag.
+
+### Added
+
+- `docs/workflows.md` explaining the CI, Release, and Dependabot
+  automation — triggers, permissions, and reasoning — with an
+  actions-used table (vendor, link, typical usage). To be updated
+  in the same commit as any workflow change.
+
 ## [2.1.1] - 2026-11-01
 
 This is the first release to ship the tag-triggered release workflow.
